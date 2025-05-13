@@ -1,0 +1,61 @@
+2025-05-12 17:58:58,994 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-12 17:58:58,994 - INFO - GPSTracking iniciado...
+2025-05-12 17:58:59,633 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 17:58:59,637 - INFO - parsed data
+2025-05-12 17:58:59,637 - INFO - aggregator ejecutado
+2025-05-12 17:58:59,637 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 17:59:59,701 - INFO - GPSTracking iniciado...
+2025-05-12 18:00:00,206 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:00:00,220 - INFO - parsed data
+2025-05-12 18:00:00,220 - INFO - aggregator ejecutado
+2025-05-12 18:00:00,225 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:01:00,520 - INFO - GPSTracking iniciado...
+2025-05-12 18:01:01,035 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:01:01,047 - INFO - parsed data
+2025-05-12 18:01:01,047 - INFO - aggregator ejecutado
+2025-05-12 18:01:01,047 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:02:01,088 - INFO - GPSTracking iniciado...
+2025-05-12 18:02:01,582 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:02:01,586 - INFO - parsed data
+2025-05-12 18:02:01,586 - INFO - aggregator ejecutado
+2025-05-12 18:02:01,586 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:03:01,641 - INFO - GPSTracking iniciado...
+2025-05-12 18:03:02,153 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:03:02,157 - INFO - parsed data
+2025-05-12 18:03:02,157 - INFO - aggregator ejecutado
+2025-05-12 18:03:02,157 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:39:01,888 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-12 18:39:01,888 - INFO - GPSTracking iniciado...
+2025-05-12 18:39:02,510 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:39:02,514 - INFO - parsed data
+2025-05-12 18:39:02,514 - INFO - aggregator ejecutado
+2025-05-12 18:39:02,514 - INFO - Generando GPX para 0 pilotos...
+2025-05-12 18:39:02,514 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:40:02,549 - INFO - GPSTracking iniciado...
+2025-05-12 18:40:03,032 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:40:03,037 - INFO - parsed data
+2025-05-12 18:40:03,037 - INFO - aggregator ejecutado
+2025-05-12 18:40:03,037 - INFO - Generando GPX para 0 pilotos...
+2025-05-12 18:40:03,037 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:41:33,637 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-12 18:41:33,637 - INFO - GPSTracking iniciado...
+2025-05-12 18:41:34,140 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:41:34,140 - INFO - parsed data
+2025-05-12 18:41:34,140 - INFO - aggregator ejecutado
+2025-05-12 18:41:34,140 - INFO - Generando GPX para 0 pilotos...
+2025-05-12 18:41:34,140 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-12 18:42:34,202 - INFO - GPSTracking iniciado...
+2025-05-12 18:42:34,700 - ERROR - Error al descargar el archivo: Código 410
+2025-05-12 18:42:34,702 - INFO - parsed data
+2025-05-12 18:42:34,702 - INFO - aggregator ejecutado
+2025-05-12 18:42:34,702 - INFO - Generando GPX para 0 pilotos...
+2025-05-12 18:42:34,704 - INFO - Pipeline ejecutado correctamente.
+
