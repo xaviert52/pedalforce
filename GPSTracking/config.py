@@ -11,6 +11,6 @@ for path in [DATA_DIR, OUTPUT_DIR, LOG_DIR]:
     os.makedirs(path, exist_ok=True)
 
 # Parámetros configurables
-KML_SOURCE_URL = "https://tracking.sporttraxx.com/races/dixies-challenge-2025/kml/ge/"
+KML_SOURCE_URL = "https://tracking.sporttraxx.com/races/plains-rally-2025/kml/ge/"
 DOWNLOAD_INTERVAL_MINUTES = 1
 MIN_DISTANCE_KM = 0

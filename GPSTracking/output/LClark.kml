@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://earth.google.com/kml/2.1">
+  <NetworkLinkControl>
+    <minRefreshPeriod>10</minRefreshPeriod>
+  </NetworkLinkControl>
+  <Document>
+    <name>vehicles</name>
+
+    <Placemark id="v_63480_1">
+      <name>2. L. Clark</name>
+      <Point>
+        <coordinates>-3.457788,52.769248</coordinates>
+      </Point>
+      <Style>
+        <BalloonStyle>
+          <text>&lt;b&gt;$[name]&lt;/b&gt;&lt;br&gt;&lt;br&gt;$[Snippet]</text>
+        </BalloonStyle>
+        <IconStyle>
+          <Icon>
+            <href>https://tracking.sporttraxx.com/static/images/ge/numbers.png</href>
+            <x>64</x><y>1984</y><w>32</w><h>32</h>
+          </Icon>
+          <color>ff00ff00</color>
+        </IconStyle>
+        <LabelStyle>
+          <scale>0.6</scale>
+        </LabelStyle>
+      </Style>
+      <Snippet>2025-05-17 11:30:08 UTC</Snippet>
+    </Placemark>
+
+    <Placemark id="v_63480_2">
+      <name>2. L. Clark</name>
+      <Point>
+        <coordinates>-3.454636,52.767579</coordinates>
+      </Point>
+      <Style>
+        <BalloonStyle>
+          <text>&lt;b&gt;$[name]&lt;/b&gt;&lt;br&gt;&lt;br&gt;$[Snippet]</text>
+        </BalloonStyle>
+        <IconStyle>
+          <Icon>
+            <href>https://tracking.sporttraxx.com/static/images/ge/numbers.png</href>
+            <x>64</x><y>1984</y><w>32</w><h>32</h>
+          </Icon>
+          <color>ff00ff00</color>
+        </IconStyle>
+        <LabelStyle>
+          <scale>0.6</scale>
+        </LabelStyle>
+      </Style>
+      <Snippet>2025-05-17 11:31:08 UTC</Snippet>
+    </Placemark>
+
+    <!-- Agrega más bloques <Placemark> similares, pero asegúrate de que:
+         1. Cada <Placemark> tenga un id único
+         2. No falte ningún < en las etiquetas
+         3. Las etiquetas estén correctamente cerradas
+    -->
+
+  </Document>
+</kml>

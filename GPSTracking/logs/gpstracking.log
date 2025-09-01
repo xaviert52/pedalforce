@@ -59,3 +59,952 @@
 2025-05-12 18:42:34,702 - INFO - Generando GPX para 0 pilotos...
 2025-05-12 18:42:34,704 - INFO - Pipeline ejecutado correctamente.
 
+2025-05-16 11:49:32,127 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-16 11:49:32,127 - INFO - GPSTracking iniciado...
+2025-05-16 11:49:32,776 - ERROR - Error al descargar el archivo: Código 410
+2025-05-16 11:49:32,787 - INFO - parsed data
+2025-05-16 11:49:32,787 - INFO - aggregator ejecutado
+2025-05-16 11:49:32,790 - INFO - Generando GPX para 0 pilotos...
+2025-05-16 11:49:32,796 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-16 11:51:04,816 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-16 11:51:04,816 - INFO - GPSTracking iniciado...
+2025-05-16 11:51:05,466 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-16_11-51-04.kml
+2025-05-16 11:51:05,505 - INFO - parsed data
+2025-05-16 11:51:05,505 - INFO - aggregator ejecutado
+2025-05-16 11:51:05,505 - INFO - Generando GPX para 0 pilotos...
+2025-05-16 11:51:05,505 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-16 11:52:05,560 - INFO - GPSTracking iniciado...
+2025-05-16 11:52:06,211 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-16_11-52-05.kml
+2025-05-16 11:52:06,264 - INFO - parsed data
+2025-05-16 11:52:06,264 - INFO - aggregator ejecutado
+2025-05-16 11:52:06,264 - INFO - Generando GPX para 0 pilotos...
+2025-05-16 11:52:06,266 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-16 12:31:12,728 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-16 12:31:12,728 - INFO - GPSTracking iniciado...
+2025-05-16 12:31:13,568 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-16_12-31-12.kml
+2025-05-16 12:31:13,601 - INFO - parsed data
+2025-05-16 12:31:13,601 - INFO - aggregator ejecutado
+2025-05-16 12:31:13,602 - INFO - Generando GPX para 0 pilotos...
+2025-05-16 12:31:13,602 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-16 12:32:13,635 - INFO - GPSTracking iniciado...
+2025-05-16 12:32:14,277 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-16_12-32-13.kml
+2025-05-16 12:32:14,310 - INFO - parsed data
+2025-05-16 12:32:14,310 - INFO - aggregator ejecutado
+2025-05-16 12:32:14,311 - INFO - Generando GPX para 0 pilotos...
+2025-05-16 12:32:14,311 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-16 12:33:14,376 - INFO - GPSTracking iniciado...
+2025-05-16 12:33:15,045 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-16_12-33-14.kml
+2025-05-16 12:33:15,086 - INFO - parsed data
+2025-05-16 12:33:15,087 - INFO - aggregator ejecutado
+2025-05-16 12:33:15,087 - INFO - Generando GPX para 0 pilotos...
+2025-05-16 12:33:15,087 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:30:11,780 - INFO - Sistema de seguimiento GPS iniciado...
+2025-05-17 06:30:11,780 - INFO - GPSTracking iniciado...
+2025-05-17 06:30:13,222 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-30-11.kml
+2025-05-17 06:30:13,363 - INFO - parsed data
+2025-05-17 06:30:13,363 - INFO - aggregator ejecutado
+2025-05-17 06:30:13,363 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:30:13,363 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:31:12,395 - INFO - GPSTracking iniciado...
+2025-05-17 06:31:13,018 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-31-12.kml
+2025-05-17 06:31:13,045 - INFO - parsed data
+2025-05-17 06:31:13,045 - INFO - aggregator ejecutado
+2025-05-17 06:31:13,046 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:31:13,046 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:32:13,084 - INFO - GPSTracking iniciado...
+2025-05-17 06:32:13,734 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-32-13.kml
+2025-05-17 06:32:13,756 - INFO - parsed data
+2025-05-17 06:32:13,756 - INFO - aggregator ejecutado
+2025-05-17 06:32:13,756 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:32:13,756 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:33:13,791 - INFO - GPSTracking iniciado...
+2025-05-17 06:33:14,997 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-33-13.kml
+2025-05-17 06:33:15,138 - INFO - parsed data
+2025-05-17 06:33:15,138 - INFO - aggregator ejecutado
+2025-05-17 06:33:15,138 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:33:15,138 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:34:15,183 - INFO - GPSTracking iniciado...
+2025-05-17 06:34:15,830 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-34-15.kml
+2025-05-17 06:34:15,851 - INFO - parsed data
+2025-05-17 06:34:15,851 - INFO - aggregator ejecutado
+2025-05-17 06:34:15,851 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:34:15,851 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:35:15,893 - INFO - GPSTracking iniciado...
+2025-05-17 06:35:16,590 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-35-15.kml
+2025-05-17 06:35:16,619 - INFO - parsed data
+2025-05-17 06:35:16,621 - INFO - aggregator ejecutado
+2025-05-17 06:35:16,622 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:35:16,622 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:36:16,647 - INFO - GPSTracking iniciado...
+2025-05-17 06:36:17,297 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-36-16.kml
+2025-05-17 06:36:17,326 - INFO - parsed data
+2025-05-17 06:36:17,326 - INFO - aggregator ejecutado
+2025-05-17 06:36:17,326 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:36:17,326 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:37:17,353 - INFO - GPSTracking iniciado...
+2025-05-17 06:37:17,866 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-37-17.kml
+2025-05-17 06:37:17,889 - INFO - parsed data
+2025-05-17 06:37:17,889 - INFO - aggregator ejecutado
+2025-05-17 06:37:17,889 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:37:17,889 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:38:17,922 - INFO - GPSTracking iniciado...
+2025-05-17 06:38:18,495 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-38-17.kml
+2025-05-17 06:38:18,516 - INFO - parsed data
+2025-05-17 06:38:18,516 - INFO - aggregator ejecutado
+2025-05-17 06:38:18,516 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:38:18,516 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:39:18,544 - INFO - GPSTracking iniciado...
+2025-05-17 06:39:19,025 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-39-18.kml
+2025-05-17 06:39:19,045 - INFO - parsed data
+2025-05-17 06:39:19,045 - INFO - aggregator ejecutado
+2025-05-17 06:39:19,057 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:39:19,057 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:40:19,082 - INFO - GPSTracking iniciado...
+2025-05-17 06:40:19,787 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-40-19.kml
+2025-05-17 06:40:19,809 - INFO - parsed data
+2025-05-17 06:40:19,809 - INFO - aggregator ejecutado
+2025-05-17 06:40:19,809 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:40:19,820 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:41:19,839 - INFO - GPSTracking iniciado...
+2025-05-17 06:41:20,333 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-41-19.kml
+2025-05-17 06:41:20,367 - INFO - parsed data
+2025-05-17 06:41:20,367 - INFO - aggregator ejecutado
+2025-05-17 06:41:20,367 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:41:20,367 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:42:20,393 - INFO - GPSTracking iniciado...
+2025-05-17 06:42:20,934 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-42-20.kml
+2025-05-17 06:42:20,965 - INFO - parsed data
+2025-05-17 06:42:20,965 - INFO - aggregator ejecutado
+2025-05-17 06:42:20,965 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:42:20,965 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:43:20,990 - INFO - GPSTracking iniciado...
+2025-05-17 06:43:21,637 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-43-20.kml
+2025-05-17 06:43:21,663 - INFO - parsed data
+2025-05-17 06:43:21,663 - INFO - aggregator ejecutado
+2025-05-17 06:43:21,663 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:43:21,663 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:44:21,691 - INFO - GPSTracking iniciado...
+2025-05-17 06:44:22,336 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-44-21.kml
+2025-05-17 06:44:22,371 - INFO - parsed data
+2025-05-17 06:44:22,371 - INFO - aggregator ejecutado
+2025-05-17 06:44:22,371 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:44:22,371 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:45:22,399 - INFO - GPSTracking iniciado...
+2025-05-17 06:45:23,182 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-45-22.kml
+2025-05-17 06:45:23,216 - INFO - parsed data
+2025-05-17 06:45:23,216 - INFO - aggregator ejecutado
+2025-05-17 06:45:23,216 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:45:23,216 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:46:23,243 - INFO - GPSTracking iniciado...
+2025-05-17 06:46:23,878 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-46-23.kml
+2025-05-17 06:46:23,917 - INFO - parsed data
+2025-05-17 06:46:23,927 - INFO - aggregator ejecutado
+2025-05-17 06:46:23,927 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:46:23,927 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:47:23,950 - INFO - GPSTracking iniciado...
+2025-05-17 06:47:24,574 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-47-23.kml
+2025-05-17 06:47:24,608 - INFO - parsed data
+2025-05-17 06:47:24,608 - INFO - aggregator ejecutado
+2025-05-17 06:47:24,608 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:47:24,608 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:48:24,635 - INFO - GPSTracking iniciado...
+2025-05-17 06:48:25,253 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-48-24.kml
+2025-05-17 06:48:25,289 - INFO - parsed data
+2025-05-17 06:48:25,289 - INFO - aggregator ejecutado
+2025-05-17 06:48:25,289 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:48:25,289 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:49:25,316 - INFO - GPSTracking iniciado...
+2025-05-17 06:49:25,815 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-49-25.kml
+2025-05-17 06:49:25,849 - INFO - parsed data
+2025-05-17 06:49:25,849 - INFO - aggregator ejecutado
+2025-05-17 06:49:25,849 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:49:25,849 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:50:25,879 - INFO - GPSTracking iniciado...
+2025-05-17 06:50:26,577 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-50-25.kml
+2025-05-17 06:50:26,615 - INFO - parsed data
+2025-05-17 06:50:26,615 - INFO - aggregator ejecutado
+2025-05-17 06:50:26,615 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:50:26,615 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:51:26,648 - INFO - GPSTracking iniciado...
+2025-05-17 06:51:27,291 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-51-26.kml
+2025-05-17 06:51:27,329 - INFO - parsed data
+2025-05-17 06:51:27,329 - INFO - aggregator ejecutado
+2025-05-17 06:51:27,329 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:51:27,329 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:52:27,357 - INFO - GPSTracking iniciado...
+2025-05-17 06:52:27,986 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-52-27.kml
+2025-05-17 06:52:28,023 - INFO - parsed data
+2025-05-17 06:52:28,023 - INFO - aggregator ejecutado
+2025-05-17 06:52:28,023 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:52:28,023 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:53:28,051 - INFO - GPSTracking iniciado...
+2025-05-17 06:53:28,701 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-53-28.kml
+2025-05-17 06:53:28,753 - INFO - parsed data
+2025-05-17 06:53:28,753 - INFO - aggregator ejecutado
+2025-05-17 06:53:28,753 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:53:28,753 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:54:28,777 - INFO - GPSTracking iniciado...
+2025-05-17 06:54:29,400 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-54-28.kml
+2025-05-17 06:54:29,452 - INFO - parsed data
+2025-05-17 06:54:29,452 - INFO - aggregator ejecutado
+2025-05-17 06:54:29,452 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:54:29,452 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:55:29,481 - INFO - GPSTracking iniciado...
+2025-05-17 06:55:30,067 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-55-29.kml
+2025-05-17 06:55:30,116 - INFO - parsed data
+2025-05-17 06:55:30,116 - INFO - aggregator ejecutado
+2025-05-17 06:55:30,116 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:55:30,116 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:56:30,145 - INFO - GPSTracking iniciado...
+2025-05-17 06:56:31,297 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-56-30.kml
+2025-05-17 06:56:31,348 - INFO - parsed data
+2025-05-17 06:56:31,348 - INFO - aggregator ejecutado
+2025-05-17 06:56:31,348 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:56:31,348 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:57:31,382 - INFO - GPSTracking iniciado...
+2025-05-17 06:57:31,996 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-57-31.kml
+2025-05-17 06:57:32,049 - INFO - parsed data
+2025-05-17 06:57:32,049 - INFO - aggregator ejecutado
+2025-05-17 06:57:32,049 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:57:32,049 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:58:32,081 - INFO - GPSTracking iniciado...
+2025-05-17 06:58:32,729 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-58-32.kml
+2025-05-17 06:58:32,781 - INFO - parsed data
+2025-05-17 06:58:32,781 - INFO - aggregator ejecutado
+2025-05-17 06:58:32,781 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:58:32,781 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 06:59:32,808 - INFO - GPSTracking iniciado...
+2025-05-17 06:59:33,454 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_06-59-32.kml
+2025-05-17 06:59:33,497 - INFO - parsed data
+2025-05-17 06:59:33,497 - INFO - aggregator ejecutado
+2025-05-17 06:59:33,497 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 06:59:33,497 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:00:33,529 - INFO - GPSTracking iniciado...
+2025-05-17 07:00:34,226 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-00-33.kml
+2025-05-17 07:00:34,279 - INFO - parsed data
+2025-05-17 07:00:34,279 - INFO - aggregator ejecutado
+2025-05-17 07:00:34,279 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:00:34,279 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:01:34,307 - INFO - GPSTracking iniciado...
+2025-05-17 07:01:34,844 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-01-34.kml
+2025-05-17 07:01:34,879 - INFO - parsed data
+2025-05-17 07:01:34,879 - INFO - aggregator ejecutado
+2025-05-17 07:01:34,879 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:01:34,879 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:02:34,916 - INFO - GPSTracking iniciado...
+2025-05-17 07:02:35,524 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-02-34.kml
+2025-05-17 07:02:35,586 - INFO - parsed data
+2025-05-17 07:02:35,586 - INFO - aggregator ejecutado
+2025-05-17 07:02:35,586 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:02:35,586 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:03:35,614 - INFO - GPSTracking iniciado...
+2025-05-17 07:03:36,240 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-03-35.kml
+2025-05-17 07:03:36,277 - INFO - parsed data
+2025-05-17 07:03:36,289 - INFO - aggregator ejecutado
+2025-05-17 07:03:36,290 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:03:36,290 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:04:36,317 - INFO - GPSTracking iniciado...
+2025-05-17 07:04:36,939 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-04-36.kml
+2025-05-17 07:04:36,989 - INFO - parsed data
+2025-05-17 07:04:36,989 - INFO - aggregator ejecutado
+2025-05-17 07:04:36,989 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:04:36,989 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:05:37,027 - INFO - GPSTracking iniciado...
+2025-05-17 07:05:37,738 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-05-37.kml
+2025-05-17 07:05:37,791 - INFO - parsed data
+2025-05-17 07:05:37,791 - INFO - aggregator ejecutado
+2025-05-17 07:05:37,791 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:05:37,791 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:06:37,830 - INFO - GPSTracking iniciado...
+2025-05-17 07:06:39,736 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-06-37.kml
+2025-05-17 07:06:39,785 - INFO - parsed data
+2025-05-17 07:06:39,785 - INFO - aggregator ejecutado
+2025-05-17 07:06:39,785 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:06:39,785 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:07:39,822 - INFO - GPSTracking iniciado...
+2025-05-17 07:07:40,448 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-07-39.kml
+2025-05-17 07:07:40,501 - INFO - parsed data
+2025-05-17 07:07:40,501 - INFO - aggregator ejecutado
+2025-05-17 07:07:40,501 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:07:40,501 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:08:40,529 - INFO - GPSTracking iniciado...
+2025-05-17 07:08:41,034 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-08-40.kml
+2025-05-17 07:08:41,090 - INFO - parsed data
+2025-05-17 07:08:41,090 - INFO - aggregator ejecutado
+2025-05-17 07:08:41,090 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:08:41,090 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:09:41,119 - INFO - GPSTracking iniciado...
+2025-05-17 07:09:45,808 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-09-41.kml
+2025-05-17 07:09:45,848 - INFO - parsed data
+2025-05-17 07:09:45,848 - INFO - aggregator ejecutado
+2025-05-17 07:09:45,848 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:09:45,861 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:10:45,889 - INFO - GPSTracking iniciado...
+2025-05-17 07:10:46,580 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-10-45.kml
+2025-05-17 07:10:46,646 - INFO - parsed data
+2025-05-17 07:10:46,646 - INFO - aggregator ejecutado
+2025-05-17 07:10:46,646 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:10:46,646 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:11:46,682 - INFO - GPSTracking iniciado...
+2025-05-17 07:11:47,297 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-11-46.kml
+2025-05-17 07:11:47,364 - INFO - parsed data
+2025-05-17 07:11:47,364 - INFO - aggregator ejecutado
+2025-05-17 07:11:47,364 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:11:47,364 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:12:47,399 - INFO - GPSTracking iniciado...
+2025-05-17 07:12:48,077 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-12-47.kml
+2025-05-17 07:12:48,134 - INFO - parsed data
+2025-05-17 07:12:48,134 - INFO - aggregator ejecutado
+2025-05-17 07:12:48,134 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:12:48,134 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:13:48,166 - INFO - GPSTracking iniciado...
+2025-05-17 07:13:48,817 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-13-48.kml
+2025-05-17 07:13:48,870 - INFO - parsed data
+2025-05-17 07:13:48,870 - INFO - aggregator ejecutado
+2025-05-17 07:13:48,870 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:13:48,870 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:14:48,907 - INFO - GPSTracking iniciado...
+2025-05-17 07:14:49,529 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-14-48.kml
+2025-05-17 07:14:49,586 - INFO - parsed data
+2025-05-17 07:14:49,586 - INFO - aggregator ejecutado
+2025-05-17 07:14:49,586 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:14:49,586 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:15:49,617 - INFO - GPSTracking iniciado...
+2025-05-17 07:15:50,369 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-15-49.kml
+2025-05-17 07:15:50,438 - INFO - parsed data
+2025-05-17 07:15:50,438 - INFO - aggregator ejecutado
+2025-05-17 07:15:50,438 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:15:50,438 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:16:50,475 - INFO - GPSTracking iniciado...
+2025-05-17 07:16:51,104 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-16-50.kml
+2025-05-17 07:16:51,162 - INFO - parsed data
+2025-05-17 07:16:51,162 - INFO - aggregator ejecutado
+2025-05-17 07:16:51,162 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:16:51,162 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:17:51,194 - INFO - GPSTracking iniciado...
+2025-05-17 07:17:51,843 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-17-51.kml
+2025-05-17 07:17:51,888 - INFO - parsed data
+2025-05-17 07:17:51,888 - INFO - aggregator ejecutado
+2025-05-17 07:17:51,888 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:17:51,888 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:18:51,930 - INFO - GPSTracking iniciado...
+2025-05-17 07:18:52,557 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-18-51.kml
+2025-05-17 07:18:52,608 - INFO - parsed data
+2025-05-17 07:18:52,608 - INFO - aggregator ejecutado
+2025-05-17 07:18:52,622 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:18:52,624 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:19:52,652 - INFO - GPSTracking iniciado...
+2025-05-17 07:19:53,291 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-19-52.kml
+2025-05-17 07:19:53,349 - INFO - parsed data
+2025-05-17 07:19:53,349 - INFO - aggregator ejecutado
+2025-05-17 07:19:53,349 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:19:53,349 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:20:53,380 - INFO - GPSTracking iniciado...
+2025-05-17 07:20:54,259 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-20-53.kml
+2025-05-17 07:20:54,312 - INFO - parsed data
+2025-05-17 07:20:54,312 - INFO - aggregator ejecutado
+2025-05-17 07:20:54,312 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:20:54,312 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:21:54,348 - INFO - GPSTracking iniciado...
+2025-05-17 07:21:54,880 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-21-54.kml
+2025-05-17 07:21:54,929 - INFO - parsed data
+2025-05-17 07:21:54,929 - INFO - aggregator ejecutado
+2025-05-17 07:21:54,929 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:21:54,929 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:22:54,969 - INFO - GPSTracking iniciado...
+2025-05-17 07:22:55,679 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-22-54.kml
+2025-05-17 07:22:55,749 - INFO - parsed data
+2025-05-17 07:22:55,749 - INFO - aggregator ejecutado
+2025-05-17 07:22:55,749 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:22:55,749 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:23:55,778 - INFO - GPSTracking iniciado...
+2025-05-17 07:23:56,396 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-23-55.kml
+2025-05-17 07:23:56,476 - INFO - parsed data
+2025-05-17 07:23:56,476 - INFO - aggregator ejecutado
+2025-05-17 07:23:56,476 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:23:56,476 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:24:56,505 - INFO - GPSTracking iniciado...
+2025-05-17 07:24:57,131 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-24-56.kml
+2025-05-17 07:24:57,199 - INFO - parsed data
+2025-05-17 07:24:57,199 - INFO - aggregator ejecutado
+2025-05-17 07:24:57,199 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:24:57,199 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:25:57,230 - INFO - GPSTracking iniciado...
+2025-05-17 07:25:57,850 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-25-57.kml
+2025-05-17 07:25:57,918 - INFO - parsed data
+2025-05-17 07:25:57,918 - INFO - aggregator ejecutado
+2025-05-17 07:25:57,918 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:25:57,918 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:26:57,955 - INFO - GPSTracking iniciado...
+2025-05-17 07:26:58,584 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-26-57.kml
+2025-05-17 07:26:58,654 - INFO - parsed data
+2025-05-17 07:26:58,654 - INFO - aggregator ejecutado
+2025-05-17 07:26:58,654 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:26:58,654 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:27:58,685 - INFO - GPSTracking iniciado...
+2025-05-17 07:27:59,337 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-27-58.kml
+2025-05-17 07:27:59,408 - INFO - parsed data
+2025-05-17 07:27:59,408 - INFO - aggregator ejecutado
+2025-05-17 07:27:59,408 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:27:59,408 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:28:59,439 - INFO - GPSTracking iniciado...
+2025-05-17 07:29:00,073 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-28-59.kml
+2025-05-17 07:29:00,140 - INFO - parsed data
+2025-05-17 07:29:00,140 - INFO - aggregator ejecutado
+2025-05-17 07:29:00,140 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:29:00,140 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:30:00,177 - INFO - GPSTracking iniciado...
+2025-05-17 07:30:00,793 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-30-00.kml
+2025-05-17 07:30:00,878 - INFO - parsed data
+2025-05-17 07:30:00,878 - INFO - aggregator ejecutado
+2025-05-17 07:30:00,878 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:30:00,878 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:31:00,912 - INFO - GPSTracking iniciado...
+2025-05-17 07:31:01,629 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-31-00.kml
+2025-05-17 07:31:01,695 - INFO - parsed data
+2025-05-17 07:31:01,695 - INFO - aggregator ejecutado
+2025-05-17 07:31:01,695 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:31:01,695 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:32:01,736 - INFO - GPSTracking iniciado...
+2025-05-17 07:32:02,382 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-32-01.kml
+2025-05-17 07:32:02,449 - INFO - parsed data
+2025-05-17 07:32:02,449 - INFO - aggregator ejecutado
+2025-05-17 07:32:02,449 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:32:02,449 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:33:02,485 - INFO - GPSTracking iniciado...
+2025-05-17 07:33:03,135 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-33-02.kml
+2025-05-17 07:33:03,222 - INFO - parsed data
+2025-05-17 07:33:03,222 - INFO - aggregator ejecutado
+2025-05-17 07:33:03,222 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:33:03,222 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:34:03,255 - INFO - GPSTracking iniciado...
+2025-05-17 07:34:03,872 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-34-03.kml
+2025-05-17 07:34:03,938 - INFO - parsed data
+2025-05-17 07:34:03,938 - INFO - aggregator ejecutado
+2025-05-17 07:34:03,938 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:34:03,938 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:35:03,976 - INFO - GPSTracking iniciado...
+2025-05-17 07:35:04,591 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-35-03.kml
+2025-05-17 07:35:04,674 - INFO - parsed data
+2025-05-17 07:35:04,674 - INFO - aggregator ejecutado
+2025-05-17 07:35:04,674 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:35:04,674 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:36:04,709 - INFO - GPSTracking iniciado...
+2025-05-17 07:36:05,411 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-36-04.kml
+2025-05-17 07:36:05,478 - INFO - parsed data
+2025-05-17 07:36:05,478 - INFO - aggregator ejecutado
+2025-05-17 07:36:05,478 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:36:05,478 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:37:05,519 - INFO - GPSTracking iniciado...
+2025-05-17 07:37:06,014 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-37-05.kml
+2025-05-17 07:37:06,097 - INFO - parsed data
+2025-05-17 07:37:06,097 - INFO - aggregator ejecutado
+2025-05-17 07:37:06,097 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:37:06,097 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:38:06,136 - INFO - GPSTracking iniciado...
+2025-05-17 07:38:06,651 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-38-06.kml
+2025-05-17 07:38:06,731 - INFO - parsed data
+2025-05-17 07:38:06,731 - INFO - aggregator ejecutado
+2025-05-17 07:38:06,733 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:38:06,733 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:39:06,763 - INFO - GPSTracking iniciado...
+2025-05-17 07:39:07,369 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-39-06.kml
+2025-05-17 07:39:07,453 - INFO - parsed data
+2025-05-17 07:39:07,453 - INFO - aggregator ejecutado
+2025-05-17 07:39:07,453 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:39:07,453 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:40:07,490 - INFO - GPSTracking iniciado...
+2025-05-17 07:40:08,107 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-40-07.kml
+2025-05-17 07:40:08,189 - INFO - parsed data
+2025-05-17 07:40:08,189 - INFO - aggregator ejecutado
+2025-05-17 07:40:08,189 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:40:08,189 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:41:08,228 - INFO - GPSTracking iniciado...
+2025-05-17 07:41:08,950 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-41-08.kml
+2025-05-17 07:41:09,028 - INFO - parsed data
+2025-05-17 07:41:09,028 - INFO - aggregator ejecutado
+2025-05-17 07:41:09,028 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:41:09,028 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:42:09,060 - INFO - GPSTracking iniciado...
+2025-05-17 07:42:09,867 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-42-09.kml
+2025-05-17 07:42:09,945 - INFO - parsed data
+2025-05-17 07:42:09,945 - INFO - aggregator ejecutado
+2025-05-17 07:42:09,945 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:42:09,945 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:43:09,989 - INFO - GPSTracking iniciado...
+2025-05-17 07:43:10,607 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-43-09.kml
+2025-05-17 07:43:10,686 - INFO - parsed data
+2025-05-17 07:43:10,686 - INFO - aggregator ejecutado
+2025-05-17 07:43:10,686 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:43:10,686 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:44:10,733 - INFO - GPSTracking iniciado...
+2025-05-17 07:44:11,354 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-44-10.kml
+2025-05-17 07:44:11,442 - INFO - parsed data
+2025-05-17 07:44:11,442 - INFO - aggregator ejecutado
+2025-05-17 07:44:11,443 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:44:11,443 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:45:11,505 - INFO - GPSTracking iniciado...
+2025-05-17 07:45:12,128 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-45-11.kml
+2025-05-17 07:45:12,223 - INFO - parsed data
+2025-05-17 07:45:12,223 - INFO - aggregator ejecutado
+2025-05-17 07:45:12,223 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:45:12,224 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:46:12,248 - INFO - GPSTracking iniciado...
+2025-05-17 07:46:12,847 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-46-12.kml
+2025-05-17 07:46:12,958 - INFO - parsed data
+2025-05-17 07:46:12,958 - INFO - aggregator ejecutado
+2025-05-17 07:46:12,959 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:46:12,960 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:47:12,991 - INFO - GPSTracking iniciado...
+2025-05-17 07:47:13,458 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-47-12.kml
+2025-05-17 07:47:13,561 - INFO - parsed data
+2025-05-17 07:47:13,561 - INFO - aggregator ejecutado
+2025-05-17 07:47:13,562 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:47:13,562 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:48:13,592 - INFO - GPSTracking iniciado...
+2025-05-17 07:48:14,060 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-48-13.kml
+2025-05-17 07:48:14,170 - INFO - parsed data
+2025-05-17 07:48:14,171 - INFO - aggregator ejecutado
+2025-05-17 07:48:14,171 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:48:14,171 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:49:14,201 - INFO - GPSTracking iniciado...
+2025-05-17 07:49:14,674 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-49-14.kml
+2025-05-17 07:49:14,781 - INFO - parsed data
+2025-05-17 07:49:14,782 - INFO - aggregator ejecutado
+2025-05-17 07:49:14,782 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:49:14,782 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:50:14,807 - INFO - GPSTracking iniciado...
+2025-05-17 07:50:15,276 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-50-14.kml
+2025-05-17 07:50:15,386 - INFO - parsed data
+2025-05-17 07:50:15,386 - INFO - aggregator ejecutado
+2025-05-17 07:50:15,386 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:50:15,386 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:51:15,420 - INFO - GPSTracking iniciado...
+2025-05-17 07:51:15,978 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-51-15.kml
+2025-05-17 07:51:16,122 - INFO - parsed data
+2025-05-17 07:51:16,122 - INFO - aggregator ejecutado
+2025-05-17 07:51:16,123 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:51:16,123 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:52:16,156 - INFO - GPSTracking iniciado...
+2025-05-17 07:52:16,628 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-52-16.kml
+2025-05-17 07:52:16,741 - INFO - parsed data
+2025-05-17 07:52:16,742 - INFO - aggregator ejecutado
+2025-05-17 07:52:16,742 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:52:16,742 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:53:16,769 - INFO - GPSTracking iniciado...
+2025-05-17 07:53:17,267 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-53-16.kml
+2025-05-17 07:53:17,381 - INFO - parsed data
+2025-05-17 07:53:17,382 - INFO - aggregator ejecutado
+2025-05-17 07:53:17,382 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:53:17,382 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:54:17,420 - INFO - GPSTracking iniciado...
+2025-05-17 07:54:18,047 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-54-17.kml
+2025-05-17 07:54:18,158 - INFO - parsed data
+2025-05-17 07:54:18,158 - INFO - aggregator ejecutado
+2025-05-17 07:54:18,159 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:54:18,159 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:55:18,189 - INFO - GPSTracking iniciado...
+2025-05-17 07:55:18,812 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-55-18.kml
+2025-05-17 07:55:18,933 - INFO - parsed data
+2025-05-17 07:55:18,933 - INFO - aggregator ejecutado
+2025-05-17 07:55:18,933 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:55:18,935 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:56:18,969 - INFO - GPSTracking iniciado...
+2025-05-17 07:56:19,665 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-56-18.kml
+2025-05-17 07:56:19,751 - INFO - parsed data
+2025-05-17 07:56:19,751 - INFO - aggregator ejecutado
+2025-05-17 07:56:19,751 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:56:19,751 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:57:19,793 - INFO - GPSTracking iniciado...
+2025-05-17 07:57:20,311 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-57-19.kml
+2025-05-17 07:57:20,430 - INFO - parsed data
+2025-05-17 07:57:20,431 - INFO - aggregator ejecutado
+2025-05-17 07:57:20,431 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:57:20,431 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:58:20,476 - INFO - GPSTracking iniciado...
+2025-05-17 07:58:21,100 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-58-20.kml
+2025-05-17 07:58:21,220 - INFO - parsed data
+2025-05-17 07:58:21,220 - INFO - aggregator ejecutado
+2025-05-17 07:58:21,221 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:58:21,221 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 07:59:21,260 - INFO - GPSTracking iniciado...
+2025-05-17 07:59:21,898 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_07-59-21.kml
+2025-05-17 07:59:22,022 - INFO - parsed data
+2025-05-17 07:59:22,022 - INFO - aggregator ejecutado
+2025-05-17 07:59:22,023 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 07:59:22,023 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:00:22,054 - INFO - GPSTracking iniciado...
+2025-05-17 08:00:22,680 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-00-22.kml
+2025-05-17 08:00:22,798 - INFO - parsed data
+2025-05-17 08:00:22,798 - INFO - aggregator ejecutado
+2025-05-17 08:00:22,798 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:00:22,798 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:01:22,826 - INFO - GPSTracking iniciado...
+2025-05-17 08:01:23,567 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-01-22.kml
+2025-05-17 08:01:23,688 - INFO - parsed data
+2025-05-17 08:01:23,689 - INFO - aggregator ejecutado
+2025-05-17 08:01:23,689 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:01:23,689 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:02:23,726 - INFO - GPSTracking iniciado...
+2025-05-17 08:02:24,375 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-02-23.kml
+2025-05-17 08:02:24,497 - INFO - parsed data
+2025-05-17 08:02:24,497 - INFO - aggregator ejecutado
+2025-05-17 08:02:24,497 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:02:24,498 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:03:24,528 - INFO - GPSTracking iniciado...
+2025-05-17 08:03:25,152 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-03-24.kml
+2025-05-17 08:03:25,274 - INFO - parsed data
+2025-05-17 08:03:25,275 - INFO - aggregator ejecutado
+2025-05-17 08:03:25,275 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:03:25,275 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:04:25,310 - INFO - GPSTracking iniciado...
+2025-05-17 08:04:25,943 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-04-25.kml
+2025-05-17 08:04:26,097 - INFO - parsed data
+2025-05-17 08:04:26,097 - INFO - aggregator ejecutado
+2025-05-17 08:04:26,097 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:04:26,098 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:05:26,121 - INFO - GPSTracking iniciado...
+2025-05-17 08:05:26,746 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-05-26.kml
+2025-05-17 08:05:26,855 - INFO - parsed data
+2025-05-17 08:05:26,855 - INFO - aggregator ejecutado
+2025-05-17 08:05:26,855 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:05:26,855 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:06:26,880 - INFO - GPSTracking iniciado...
+2025-05-17 08:06:27,463 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-06-26.kml
+2025-05-17 08:06:27,569 - INFO - parsed data
+2025-05-17 08:06:27,570 - INFO - aggregator ejecutado
+2025-05-17 08:06:27,570 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:06:27,570 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:07:27,594 - INFO - GPSTracking iniciado...
+2025-05-17 08:07:28,078 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-07-27.kml
+2025-05-17 08:07:28,182 - INFO - parsed data
+2025-05-17 08:07:28,183 - INFO - aggregator ejecutado
+2025-05-17 08:07:28,183 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:07:28,183 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:08:28,224 - INFO - GPSTracking iniciado...
+2025-05-17 08:08:28,843 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-08-28.kml
+2025-05-17 08:08:28,970 - INFO - parsed data
+2025-05-17 08:08:28,970 - INFO - aggregator ejecutado
+2025-05-17 08:08:28,970 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:08:28,971 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:09:28,999 - INFO - GPSTracking iniciado...
+2025-05-17 08:09:29,610 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-09-29.kml
+2025-05-17 08:09:29,737 - INFO - parsed data
+2025-05-17 08:09:29,738 - INFO - aggregator ejecutado
+2025-05-17 08:09:29,738 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:09:29,738 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:10:29,768 - INFO - GPSTracking iniciado...
+2025-05-17 08:10:30,392 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-10-29.kml
+2025-05-17 08:10:30,527 - INFO - parsed data
+2025-05-17 08:10:30,528 - INFO - aggregator ejecutado
+2025-05-17 08:10:30,528 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:10:30,528 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:11:30,560 - INFO - GPSTracking iniciado...
+2025-05-17 08:11:31,313 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-11-30.kml
+2025-05-17 08:11:31,447 - INFO - parsed data
+2025-05-17 08:11:31,447 - INFO - aggregator ejecutado
+2025-05-17 08:11:31,448 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:11:31,448 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:12:31,490 - INFO - GPSTracking iniciado...
+2025-05-17 08:12:32,114 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-12-31.kml
+2025-05-17 08:12:32,241 - INFO - parsed data
+2025-05-17 08:12:32,242 - INFO - aggregator ejecutado
+2025-05-17 08:12:32,242 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:12:32,242 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:13:32,286 - INFO - GPSTracking iniciado...
+2025-05-17 08:13:32,790 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-13-32.kml
+2025-05-17 08:13:32,938 - INFO - parsed data
+2025-05-17 08:13:32,939 - INFO - aggregator ejecutado
+2025-05-17 08:13:32,939 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:13:32,939 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:14:32,967 - INFO - GPSTracking iniciado...
+2025-05-17 08:14:33,585 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-14-32.kml
+2025-05-17 08:14:33,718 - INFO - parsed data
+2025-05-17 08:14:33,719 - INFO - aggregator ejecutado
+2025-05-17 08:14:33,719 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:14:33,719 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:15:33,755 - INFO - GPSTracking iniciado...
+2025-05-17 08:15:34,383 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-15-33.kml
+2025-05-17 08:15:34,477 - INFO - parsed data
+2025-05-17 08:15:34,477 - INFO - aggregator ejecutado
+2025-05-17 08:15:34,477 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:15:34,477 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:16:34,540 - INFO - GPSTracking iniciado...
+2025-05-17 08:16:35,323 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-16-34.kml
+2025-05-17 08:16:35,458 - INFO - parsed data
+2025-05-17 08:16:35,459 - INFO - aggregator ejecutado
+2025-05-17 08:16:35,459 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:16:35,459 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:17:35,483 - INFO - GPSTracking iniciado...
+2025-05-17 08:17:36,114 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-17-35.kml
+2025-05-17 08:17:36,268 - INFO - parsed data
+2025-05-17 08:17:36,268 - INFO - aggregator ejecutado
+2025-05-17 08:17:36,268 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:17:36,270 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:18:36,302 - INFO - GPSTracking iniciado...
+2025-05-17 08:18:36,916 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-18-36.kml
+2025-05-17 08:18:37,053 - INFO - parsed data
+2025-05-17 08:18:37,054 - INFO - aggregator ejecutado
+2025-05-17 08:18:37,054 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:18:37,054 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:19:37,109 - INFO - GPSTracking iniciado...
+2025-05-17 08:19:37,754 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-19-37.kml
+2025-05-17 08:19:37,894 - INFO - parsed data
+2025-05-17 08:19:37,895 - INFO - aggregator ejecutado
+2025-05-17 08:19:37,895 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:19:37,895 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:20:37,931 - INFO - GPSTracking iniciado...
+2025-05-17 08:20:38,553 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-20-37.kml
+2025-05-17 08:20:38,698 - INFO - parsed data
+2025-05-17 08:20:38,699 - INFO - aggregator ejecutado
+2025-05-17 08:20:38,699 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:20:38,699 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:21:38,739 - INFO - GPSTracking iniciado...
+2025-05-17 08:21:39,446 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-21-38.kml
+2025-05-17 08:21:39,586 - INFO - parsed data
+2025-05-17 08:21:39,586 - INFO - aggregator ejecutado
+2025-05-17 08:21:39,586 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:21:39,586 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:22:39,612 - INFO - GPSTracking iniciado...
+2025-05-17 08:22:40,102 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-22-39.kml
+2025-05-17 08:22:40,224 - INFO - parsed data
+2025-05-17 08:22:40,225 - INFO - aggregator ejecutado
+2025-05-17 08:22:40,225 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:22:40,226 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:23:40,250 - INFO - GPSTracking iniciado...
+2025-05-17 08:23:40,733 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-23-40.kml
+2025-05-17 08:23:40,853 - INFO - parsed data
+2025-05-17 08:23:40,854 - INFO - aggregator ejecutado
+2025-05-17 08:23:40,855 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:23:40,855 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:24:40,893 - INFO - GPSTracking iniciado...
+2025-05-17 08:24:41,365 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-24-40.kml
+2025-05-17 08:24:41,485 - INFO - parsed data
+2025-05-17 08:24:41,486 - INFO - aggregator ejecutado
+2025-05-17 08:24:41,486 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:24:41,486 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:25:41,516 - INFO - GPSTracking iniciado...
+2025-05-17 08:25:42,003 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-25-41.kml
+2025-05-17 08:25:42,119 - INFO - parsed data
+2025-05-17 08:25:42,120 - INFO - aggregator ejecutado
+2025-05-17 08:25:42,120 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:25:42,120 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:26:42,149 - INFO - GPSTracking iniciado...
+2025-05-17 08:26:42,732 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-26-42.kml
+2025-05-17 08:26:42,869 - INFO - parsed data
+2025-05-17 08:26:42,869 - INFO - aggregator ejecutado
+2025-05-17 08:26:42,869 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:26:42,870 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:27:42,903 - INFO - GPSTracking iniciado...
+2025-05-17 08:27:43,700 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-27-42.kml
+2025-05-17 08:27:43,849 - INFO - parsed data
+2025-05-17 08:27:43,850 - INFO - aggregator ejecutado
+2025-05-17 08:27:43,850 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:27:43,850 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:28:43,897 - INFO - GPSTracking iniciado...
+2025-05-17 08:28:44,381 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-28-43.kml
+2025-05-17 08:28:44,512 - INFO - parsed data
+2025-05-17 08:28:44,513 - INFO - aggregator ejecutado
+2025-05-17 08:28:44,513 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:28:44,513 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:29:44,543 - INFO - GPSTracking iniciado...
+2025-05-17 08:29:45,024 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-29-44.kml
+2025-05-17 08:29:45,205 - INFO - parsed data
+2025-05-17 08:29:45,207 - INFO - aggregator ejecutado
+2025-05-17 08:29:45,208 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:29:45,209 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:30:45,272 - INFO - GPSTracking iniciado...
+2025-05-17 08:30:45,750 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-30-45.kml
+2025-05-17 08:30:45,907 - INFO - parsed data
+2025-05-17 08:30:45,909 - INFO - aggregator ejecutado
+2025-05-17 08:30:45,909 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:30:45,909 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:31:45,983 - INFO - GPSTracking iniciado...
+2025-05-17 08:31:46,550 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-31-45.kml
+2025-05-17 08:31:46,719 - INFO - parsed data
+2025-05-17 08:31:46,720 - INFO - aggregator ejecutado
+2025-05-17 08:31:46,720 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:31:46,720 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:32:46,759 - INFO - GPSTracking iniciado...
+2025-05-17 08:32:47,265 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-32-46.kml
+2025-05-17 08:32:47,420 - INFO - parsed data
+2025-05-17 08:32:47,420 - INFO - aggregator ejecutado
+2025-05-17 08:32:47,420 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:32:47,421 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:33:47,483 - INFO - GPSTracking iniciado...
+2025-05-17 08:33:47,976 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-33-47.kml
+2025-05-17 08:33:48,136 - INFO - parsed data
+2025-05-17 08:33:48,137 - INFO - aggregator ejecutado
+2025-05-17 08:33:48,137 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:33:48,137 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:34:48,184 - INFO - GPSTracking iniciado...
+2025-05-17 08:34:48,687 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-34-48.kml
+2025-05-17 08:34:48,842 - INFO - parsed data
+2025-05-17 08:34:48,843 - INFO - aggregator ejecutado
+2025-05-17 08:34:48,843 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:34:48,843 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:35:48,897 - INFO - GPSTracking iniciado...
+2025-05-17 08:35:49,382 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-35-48.kml
+2025-05-17 08:35:49,561 - INFO - parsed data
+2025-05-17 08:35:49,562 - INFO - aggregator ejecutado
+2025-05-17 08:35:49,562 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:35:49,562 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:36:49,620 - INFO - GPSTracking iniciado...
+2025-05-17 08:36:50,171 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-36-49.kml
+2025-05-17 08:36:50,352 - INFO - parsed data
+2025-05-17 08:36:50,352 - INFO - aggregator ejecutado
+2025-05-17 08:36:50,352 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:36:50,352 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:37:50,384 - INFO - GPSTracking iniciado...
+2025-05-17 08:37:50,863 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-37-50.kml
+2025-05-17 08:37:51,030 - INFO - parsed data
+2025-05-17 08:37:51,031 - INFO - aggregator ejecutado
+2025-05-17 08:37:51,031 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:37:51,031 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:38:51,139 - INFO - GPSTracking iniciado...
+2025-05-17 08:38:51,769 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-38-51.kml
+2025-05-17 08:38:51,915 - INFO - parsed data
+2025-05-17 08:38:51,915 - INFO - aggregator ejecutado
+2025-05-17 08:38:51,915 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:38:51,915 - INFO - Pipeline ejecutado correctamente.
+
+2025-05-17 08:39:51,943 - INFO - GPSTracking iniciado...
+2025-05-17 08:39:52,816 - INFO - KML guardado exitosamente: C:\Users\Usuario\Desktop\xt\projects\GPSTracking\data\live_2025-05-17_08-39-51.kml
+2025-05-17 08:39:52,950 - INFO - parsed data
+2025-05-17 08:39:52,951 - INFO - aggregator ejecutado
+2025-05-17 08:39:52,951 - INFO - Generando GPX para 0 pilotos...
+2025-05-17 08:39:52,951 - INFO - Pipeline ejecutado correctamente.
+
